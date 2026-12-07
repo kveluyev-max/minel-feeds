@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<merchant_offers date="2026-12-08T00:50:02+05:00" xmlns="halyk_market" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<merchant_offers date="2026-12-08T01:50:01+05:00" xmlns="halyk_market" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <company>Minel</company><merchantid>47791</merchantid><offers>
 <offer sku="00002"><model>BERGAMO Magic Snail BB SPF 50 крем Универсальный</model><barcodes><barcode>8809180015772</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>3820</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="00010"><model>Armaf Vanity Femme дезодорант для женщин 200 мл</model><brand>Armaf</brand><barcodes><barcode>6085010094281</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="7"/></stocks><price>3500</price><loanPeriod>12</loanPeriod></offer>
@@ -344,7 +344,6 @@
 <offer sku="02442"><model>Relouis Помада губная жидкая матовая "Nude Matte 13</model><brand>RELOUIS</brand><barcodes><barcode>4810438017961</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="4"/></stocks><price>3450</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02443"><model>Relouis Помада губная жидкая матовая "Nude Matte 14</model><brand>RELOUIS</brand><barcodes><barcode>4810438017978</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="4"/></stocks><price>3960</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02445"><model>Relouis Помада губная жидкая матовая "Nude Matte 18</model><brand>RELOUIS</brand><barcodes><barcode>4810438020787</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="5"/></stocks><price>3450</price><loanPeriod>12</loanPeriod></offer>
-<offer sku="02446"><model>Relouis Помада губная жидкая матовая "Nude Matte 23</model><brand>RELOUIS</brand><barcodes><barcode>4810438026550</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="1"/></stocks><price>3220</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02473"><model>Стойкая крем-краска для волос Faberlic Expert тон 4.0</model><barcodes><barcode>4690302772123</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="1"/></stocks><price>2640</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02474"><model>Стойкая крем-краска для волос Faberlic Expert тон 4.1</model><barcodes><barcode>4690302772147</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>2640</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02495"><model>Mippeum Коллагеновое желе с красным грейпфрутом, 15 стиков, Red Grapef</model><barcodes><barcode>8809772272392</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="1"/></stocks><price>8940</price><loanPeriod>12</loanPeriod></offer>
