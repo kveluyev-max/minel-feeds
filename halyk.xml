@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<merchant_offers date="2026-12-12T00:50:02+05:00" xmlns="halyk_market" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<merchant_offers date="2026-12-12T01:50:02+05:00" xmlns="halyk_market" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <company>Minel</company><merchantid>47791</merchantid><offers>
 <offer sku="00002"><model>BERGAMO Magic Snail BB SPF 50 крем Универсальный</model><brand>BERGAMO</brand><barcodes><barcode>8809180015772</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>3820</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="00010"><model>Armaf Vanity Femme дезодорант для женщин 200 мл</model><brand>Armaf</brand><barcodes><barcode>6085010094281</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="3"/></stocks><price>3500</price><loanPeriod>12</loanPeriod></offer>
@@ -1164,7 +1164,7 @@
 <offer sku="04710"><model>essence Kajal 32 Red Velvet, 1 g</model><barcodes><barcode>4059729624338</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>1590</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="04711"><model>Lipliner Line &amp; Stain! Tattoo 01 Everyone`S Nude-Pink, 1,1 ml</model><brand>Essence</brand><barcodes><barcode>4059729622082</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>2840</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="04712"><model>Lipliner Line &amp; Stain! Tattoo 02Everyone`S Nude-Pink, 1,1 ml</model><barcodes><barcode>4059729622105</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>2840</price><loanPeriod>12</loanPeriod></offer>
-<offer sku="04713"><model>Lipliner Line &amp; Stain! Tattoo 03</model><brand>Essence</brand><barcodes><barcode>4059729622129</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>2840</price><loanPeriod>12</loanPeriod></offer>
+<offer sku="04713"><model>Lipliner Line &amp; Stain! Tattoo 03</model><brand>Essence</brand><barcodes><barcode>4059729622129</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="1"/></stocks><price>2840</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="04714"><model>Lipliner Line &amp; Stain! Tattoo 04</model><barcodes><barcode>4059729622143</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>2840</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="04715"><model>essence CC Coverstick 10 Green, 6 g</model><barcodes><barcode>4059729618337</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>2670</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="04716"><model>essence Concealer CC Coverstick 30 Pink, 6 g</model><barcodes><barcode>4059729618375</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>2670</price><loanPeriod>12</loanPeriod></offer>
