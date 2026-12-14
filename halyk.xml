@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<merchant_offers date="2026-12-15T02:51:05+05:00" xmlns="halyk_market" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<merchant_offers date="2026-12-15T03:50:02+05:00" xmlns="halyk_market" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <company>Minel</company><merchantid>47791</merchantid><offers>
 <offer sku="00002"><model>BERGAMO Magic Snail BB SPF 50 крем Универсальный</model><brand>BERGAMO</brand><barcodes><barcode>8809180015772</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>3820</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="00004"><model>Aromasq A 1009 EDP 100 ml</model><brand>Aromasq</brand><barcodes><barcode>6290102018063</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="11"/></stocks><price>2300</price><loanPeriod>12</loanPeriod></offer>
@@ -1242,4 +1242,5 @@
 <offer sku="04788"><model>COSMO тонер для лица роза 250мл</model><barcodes><barcode>6294015133493</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="15"/></stocks><price>1550</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="04789"><model>Новогодний набор Cosmolive «Свежесть и защита» для жирной кожи: гель-к</model><brand>COSMOLIVE</brand><barcodes><barcode>2000000107196</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="18"/></stocks><price>7590</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="04790"><model>Подарочный набор Cosmolive для чувствительной кожи: крем для лица 50 м</model><barcodes><barcode>2000000107202</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="25"/></stocks><price>7590</price><loanPeriod>12</loanPeriod></offer>
+<offer sku="04791"><model>Подарочный набор Cosmolive для интимной гигиены: гель с лавандой 300 м</model><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="18"/></stocks><price>4190</price><loanPeriod>12</loanPeriod></offer>
 </offers></merchant_offers>
