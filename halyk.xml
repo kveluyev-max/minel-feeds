@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<merchant_offers date="2026-12-21T22:51:14+05:00" xmlns="halyk_market" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<merchant_offers date="2026-12-21T23:50:01+05:00" xmlns="halyk_market" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <company>Minel</company><merchantid>47791</merchantid><offers>
 <offer sku="00002"><model>BERGAMO Magic Snail BB SPF 50 крем Универсальный</model><brand>BERGAMO</brand><barcodes><barcode>8809180015772</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>4270</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="00004"><model>Aromasq A 1009 EDP 100 ml</model><brand>Aromasq</brand><barcodes><barcode>6290102018063</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="9"/></stocks><price>2000</price><loanPeriod>12</loanPeriod></offer>
@@ -251,7 +251,7 @@
 <offer sku="02049"><model>Слабокислотный гель для умывания для чувствительной кожи Heimish pH 5.</model><barcodes><barcode>8809481760722</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="3"/></stocks><price>3640</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02059"><model>Пудра Gabrini Matte Powder сухая №03 бежевый</model><brand>Gabrini</brand><barcodes><barcode>8696814071736</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="12"/></stocks><price>1980</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02060"><model>Пудра Gabrini Matte Powder сухая 1 светло-бежевый</model><brand>Gabrini</brand><barcodes><barcode>8696814071712</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="16"/></stocks><price>1980</price><loanPeriod>12</loanPeriod></offer>
-<offer sku="02064"><model>Пудра Essence All about matt! Fixing Compact Powder</model><barcodes><barcode>4250587735543</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="2"/></stocks><price>2480</price><loanPeriod>12</loanPeriod></offer>
+<offer sku="02064"><model>Пудра Essence All about matt! Fixing Compact Powder</model><barcodes><barcode>4250587735543</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="1"/></stocks><price>2480</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02065"><model>Снежный Лотос от ревматизма | 4 банки</model><barcodes><barcode>6932354112563</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="3"/></stocks><price>3100</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02068"><model>Премиум-крем с золотом и муцином улитки Medi-Peel 24K Gold Snail Cream</model><barcodes><barcode>8809409345758</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="1"/></stocks><price>8020</price><loanPeriod>12</loanPeriod></offer>
 <offer sku="02074"><model>Регенерирующий крем с муцином улитки для ухода за зрелой кожей Farmsta</model><barcodes><barcode>8809317289274</barcode></barcodes><stocks><stock storeId="Minel_pp1" available="yes" stockLevel="1"/></stocks><price>3300</price><loanPeriod>12</loanPeriod></offer>
