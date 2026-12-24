@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="23.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="24.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
 <company>Naturelle</company>
 <merchantid>30259283</merchantid>
 <offers>
@@ -32,7 +32,7 @@
 <offer sku="00278"><model>Пудра для бровей Catrice Brow Powder Set Waterproof тон 20</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>9390</price></offer>
 <offer sku="00280"><model>Relouis Nude Matte Помада для губ жидкая матовая тон 21</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>8880</price></offer>
 <offer sku="00340"><model>Подводка для глаз Essence 24ever Ink Liner тон 01</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>4330</price></offer>
-<offer sku="00403"><model>Карандаш-кайал для глаз Essence Kajal тон 01, чёрный</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="6"/></availabilities><price>1870</price></offer>
+<offer sku="00403"><model>Карандаш-кайал для глаз Essence Kajal тон 01, чёрный</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="5"/></availabilities><price>1870</price></offer>
 <offer sku="00404"><model>Essence Карандаш для век стойкий #12 i have a green</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>2640</price></offer>
 <offer sku="00413"><model>ESSENCE КАРАНДАШ ДЛЯ ЛИЦА КОРРЕКТИРУЮЩИЙ №30 MATT HONEY_REGULAR</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>3410</price></offer>
 <offer sku="00414"><model>Карандаш для бровей Essence Eyebrow Designer тон 01 Black</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>2720</price></offer>
