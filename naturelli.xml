@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="24.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="25.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
 <company>Naturelle</company>
 <merchantid>30259283</merchantid>
 <offers>
@@ -160,7 +160,7 @@
 <offer sku="02144"><model>Тени для глаз Soffio Masters 11 Классический Смоки Айс · Classic Smoky Eyes</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
 <offer sku="02146"><model>Тени для глаз Soffio Masters 01 Классическое Трио · Classic Trio</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>2690</price></offer>
 <offer sku="02148"><model>Тени для глаз Soffio Masters 24 Приглушённый Розовый · Muted Pink</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>2690</price></offer>
-<offer sku="02176"><model>Тени для век 202 Quartet Terracotta Gabrini  Габрини</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="3"/></availabilities><price>3490</price></offer>
+<offer sku="02176"><model>Тени для век 202 Quartet Terracotta Gabrini  Габрини</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="4"/></availabilities><price>3490</price></offer>
 <offer sku="02182"><model>Тени для глаз Soffio Masters 08 Изящный Коричневый · Magnificent Brown</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
 <offer sku="02185"><model>Тени для глаз Soffio Masters 07 Альпийский Эдельвейс · Alpine Edelweiss</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
 <offer sku="02188"><model>Тени для глаз Soffio Masters 20 Скандинавский Нюд · Northern Nudes</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
@@ -179,8 +179,8 @@
 <offer sku="02439"><model>Тени для глаз Soffio Masters 22 Стильный · Rich Style</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
 <offer sku="02440"><model>Relouis Помада губная жидкая матовая "Nude Matte 10</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>8880</price></offer>
 <offer sku="02441"><model>Relouis Помада губная жидкая матовая "Nude Matte 11</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>8880</price></offer>
-<offer sku="02442"><model>Relouis Помада губная жидкая матовая "Nude Matte 13</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>9280</price></offer>
-<offer sku="02443"><model>Relouis Помада губная жидкая матовая "Nude Matte 14</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="3"/></availabilities><price>13580</price></offer>
+<offer sku="02442"><model>Relouis Помада губная жидкая матовая "Nude Matte 13</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>9280</price></offer>
+<offer sku="02443"><model>Relouis Помада губная жидкая матовая "Nude Matte 14</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>13580</price></offer>
 <offer sku="02445"><model>Relouis Помада губная жидкая матовая "Nude Matte 18</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>9280</price></offer>
 <offer sku="02446"><model>Relouis Помада губная жидкая матовая "Nude Matte 23</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>8880</price></offer>
 <offer sku="02447"><model>Relouis Помада губная жидкая матовая "Nude Matte 24</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>8880</price></offer>
@@ -236,7 +236,7 @@
 <offer sku="03919"><model>Concealer Hydrating Longwear Silky Blur 20,</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>8770</price></offer>
 <offer sku="03999"><model>Карандаш KOLORIS CLASSIC KL-5-05 Chantagne/ореховый д/губ 05</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="5"/></availabilities><price>600</price></offer>
 <offer sku="04026"><model>спонж для умывания 2шт Kiss Lovely</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>770</price></offer>
-<offer sku="04037"><model>детские влажные салфетки ALTYN BALA 8шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="11"/></availabilities><price>150</price></offer>
+<offer sku="04037"><model>детские влажные салфетки ALTYN BALA 8шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="10"/></availabilities><price>150</price></offer>
 <offer sku="04086"><model>Shower Towel Мочалка для душа средней жесткости, цветы, в ассортименте, 1 шт.</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>1270</price></offer>
 <offer sku="04290"><model>SHARMEL Скульптор Estrade компактный №201 7 гр</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>13930</price></offer>
 <offer sku="04314"><model>Aura Ватные диски Classic 120шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>1300</price></offer>
