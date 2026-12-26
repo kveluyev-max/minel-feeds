@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="25.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="26.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
 <company>Naturelle</company>
 <merchantid>30259283</merchantid>
 <offers>
@@ -179,7 +179,7 @@
 <offer sku="02439"><model>Тени для глаз Soffio Masters 22 Стильный · Rich Style</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
 <offer sku="02440"><model>Relouis Помада губная жидкая матовая "Nude Matte 10</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>8880</price></offer>
 <offer sku="02441"><model>Relouis Помада губная жидкая матовая "Nude Matte 11</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>8880</price></offer>
-<offer sku="02442"><model>Relouis Помада губная жидкая матовая "Nude Matte 13</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>9280</price></offer>
+<offer sku="02442"><model>Relouis Помада губная жидкая матовая "Nude Matte 13</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>9280</price></offer>
 <offer sku="02443"><model>Relouis Помада губная жидкая матовая "Nude Matte 14</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>13580</price></offer>
 <offer sku="02445"><model>Relouis Помада губная жидкая матовая "Nude Matte 18</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>9280</price></offer>
 <offer sku="02446"><model>Relouis Помада губная жидкая матовая "Nude Matte 23</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>8880</price></offer>
@@ -229,14 +229,14 @@
 <offer sku="03481"><model>Жидкая помада для губ Relouis True Matte матовая тон 05 приглушённый нейтральный розовый 4.5 гр</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>8880</price></offer>
 <offer sku="03496"><model>Тушь для ресниц Art Visage Slim черная 7 мл</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>15450</price></offer>
 <offer sku="03577"><model>Консилер жидкий Gabrini Liquid тон 03</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>3100</price></offer>
-<offer sku="03888"><model>Concealer True Skin High Cover - 020: Warm Beige</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>9900</price></offer>
+<offer sku="03888"><model>Concealer True Skin High Cover - 020: Warm Beige</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>9900</price></offer>
 <offer sku="03901"><model>Blush Soft Baked 10 Soft Bloom,</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="3"/></availabilities><price>4850</price></offer>
 <offer sku="03902"><model>Румяна Essence Soft Baked Blush тон 20 Peach Please</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="3"/></availabilities><price>4850</price></offer>
 <offer sku="03903"><model>Карандаш для бровей micro precise brow pencil, 02 Taupe essence</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>3670</price></offer>
 <offer sku="03919"><model>Concealer Hydrating Longwear Silky Blur 20,</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>8770</price></offer>
 <offer sku="03999"><model>Карандаш KOLORIS CLASSIC KL-5-05 Chantagne/ореховый д/губ 05</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="5"/></availabilities><price>600</price></offer>
 <offer sku="04026"><model>спонж для умывания 2шт Kiss Lovely</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>770</price></offer>
-<offer sku="04037"><model>детские влажные салфетки ALTYN BALA 8шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="10"/></availabilities><price>150</price></offer>
+<offer sku="04037"><model>детские влажные салфетки ALTYN BALA 8шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="8"/></availabilities><price>150</price></offer>
 <offer sku="04086"><model>Shower Towel Мочалка для душа средней жесткости, цветы, в ассортименте, 1 шт.</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>1270</price></offer>
 <offer sku="04290"><model>SHARMEL Скульптор Estrade компактный №201 7 гр</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>13930</price></offer>
 <offer sku="04314"><model>Aura Ватные диски Classic 120шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>1300</price></offer>
@@ -248,7 +248,7 @@
 <offer sku="04605"><model>Тени для глаз Soffio Masters 18 Океанический Камень · Oceanic Stone</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
 <offer sku="04606"><model>Тени для глаз Soffio Masters 19 Космические Алмазы · Stardust Diamonds</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
 <offer sku="04607"><model>Тени для глаз Soffio Masters 23 Дерзкий Рубин · Daring Ruby</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
-<offer sku="04608"><model>Тени для глаз Soffio Masters 27 Танго на Море · Tango on Sea</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
+<offer sku="04608"><model>Тени для глаз Soffio Masters 27 Танго на Море · Tango on Sea</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>2690</price></offer>
 <offer sku="04654"><model>Блеск для губ Gloss Up! 01 Chromatic Touch 5ml</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>4650</price></offer>
 <offer sku="04655"><model>Блеск для губ Gloss Up! 02 Ice Pop 5ml</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>4650</price></offer>
 <offer sku="04656"><model>Блеск для губ Gloss Up! 03 Sorbae 5ml</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>4650</price></offer>
