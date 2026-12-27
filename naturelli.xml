@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="26.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="27.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
 <company>Naturelle</company>
 <merchantid>30259283</merchantid>
 <offers>
@@ -199,7 +199,7 @@
 <offer sku="02578"><model>Тушь для ресниц водостойкая call me Queen effect mascara wp essence</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>8880</price></offer>
 <offer sku="02579"><model>Тушь для ресниц Essence Lash Princess False Lash Effect, коричневая</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>8880</price></offer>
 <offer sku="02581"><model>Жидкий хайлайтер Essence Baby Got Glow тон 20 Rose and Shine</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>9430</price></offer>
-<offer sku="02586"><model>Пинцет для бровей ART SOFFIO TW-518</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="6"/></availabilities><price>1610</price></offer>
+<offer sku="02586"><model>Пинцет для бровей ART SOFFIO TW-518</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="5"/></availabilities><price>1610</price></offer>
 <offer sku="02669"><model>Тушь для ресниц Essence Maximum Definition</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>4330</price></offer>
 <offer sku="02709"><model>01 Deep Black Essence tiny tip liner Подводка для глаз водостойкая1,1</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>4330</price></offer>
 <offer sku="02710"><model>Тушь для ресниц Boost Up Volume &amp; Lash Boost Mascara 010 CATRICE</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>8930</price></offer>
@@ -218,10 +218,10 @@
 <offer sku="03210"><model>Блеск для губ Gloss Obsessed Lip Glaze, 010 CATRICE</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>4720</price></offer>
 <offer sku="03239"><model>Румяна запечённые Catrice Soft Glam Baked Blush тон 020 Peachy Breeze</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="7"/></availabilities><price>13570</price></offer>
 <offer sku="03243"><model>Палетка теней для век Diamond Treasures Cream to Powder Eyeshadow, 010 Hazel Spark CATRICE</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>9540</price></offer>
-<offer sku="03245"><model>Палетка теней для век Diamond Treasures Cream to Powder Eyeshadow, 030 Smokey Diamond CATRICE</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>9540</price></offer>
+<offer sku="03245"><model>Палетка теней для век Diamond Treasures Cream to Powder Eyeshadow, 030 Smokey Diamond CATRICE</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>9540</price></offer>
 <offer sku="03249"><model>Тушь Catrice Tubing Stay In Place Volume 010</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>14500</price></offer>
 <offer sku="03250"><model>Тушь Catrice Hyper Lash 010 Electric Black</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>16030</price></offer>
-<offer sku="03252"><model>Тушь для ресниц водостойкая Catrice Hyper Lash Waterproof тон 010 Electric Black</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>4100</price></offer>
+<offer sku="03252"><model>Тушь для ресниц водостойкая Catrice Hyper Lash Waterproof тон 010 Electric Black</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>4100</price></offer>
 <offer sku="03339"><model>ART SOFFIO Magic Brilliance помада 703 Весеннее утро</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2640</price></offer>
 <offer sku="03429"><model>Хайлайтер для лица Catrice More Than Glow Highlighter (5,9 г) - 010 Ultimate Platinum Glaze жемчужный</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>14540</price></offer>
 <offer sku="03434"><model>Бронзер 10</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="3"/></availabilities><price>4850</price></offer>
@@ -236,7 +236,7 @@
 <offer sku="03919"><model>Concealer Hydrating Longwear Silky Blur 20,</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>8770</price></offer>
 <offer sku="03999"><model>Карандаш KOLORIS CLASSIC KL-5-05 Chantagne/ореховый д/губ 05</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="5"/></availabilities><price>600</price></offer>
 <offer sku="04026"><model>спонж для умывания 2шт Kiss Lovely</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>770</price></offer>
-<offer sku="04037"><model>детские влажные салфетки ALTYN BALA 8шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="8"/></availabilities><price>150</price></offer>
+<offer sku="04037"><model>детские влажные салфетки ALTYN BALA 8шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="6"/></availabilities><price>150</price></offer>
 <offer sku="04086"><model>Shower Towel Мочалка для душа средней жесткости, цветы, в ассортименте, 1 шт.</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>1270</price></offer>
 <offer sku="04290"><model>SHARMEL Скульптор Estrade компактный №201 7 гр</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>13930</price></offer>
 <offer sku="04314"><model>Aura Ватные диски Classic 120шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>1300</price></offer>
