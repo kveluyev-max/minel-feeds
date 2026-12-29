@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="28.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="29.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
 <company>Naturelle</company>
 <merchantid>30259283</merchantid>
 <offers>
@@ -93,7 +93,7 @@
 <offer sku="01133"><model>Darshan благовония палочки Cool Water 8 шт</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>490</price></offer>
 <offer sku="01141"><model>Благовония Лаванда Darshan квадрат, 8 палочек</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>670</price></offer>
 <offer sku="01147"><model>Благовония Сандал Darshan квадрат, 8 палочек</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>540</price></offer>
-<offer sku="01171"><model>Блеск для губ Extreme Shine Volume Lipgloss, 01 Crystal Clear прозрачный essence</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="4"/></availabilities><price>3670</price></offer>
+<offer sku="01171"><model>Блеск для губ Extreme Shine Volume Lipgloss, 01 Crystal Clear прозрачный essence</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="3"/></availabilities><price>3670</price></offer>
 <offer sku="01184"><model>Бальзам для губ оттеночный Catrice Melt &amp; Plump Juicy Lip Plumper тон 040 Call Nine Wine</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>9240</price></offer>
 <offer sku="01185"><model>Catrice Max It Up Lip Booster Extreme блеск для губ 070</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>8700</price></offer>
 <offer sku="01187"><model>Блеск для губ Catrice Plump It Up тон 110</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>8670</price></offer>
@@ -236,7 +236,7 @@
 <offer sku="03919"><model>Concealer Hydrating Longwear Silky Blur 20,</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>8770</price></offer>
 <offer sku="03999"><model>Карандаш KOLORIS CLASSIC KL-5-05 Chantagne/ореховый д/губ 05</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="5"/></availabilities><price>600</price></offer>
 <offer sku="04026"><model>спонж для умывания 2шт Kiss Lovely</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>770</price></offer>
-<offer sku="04037"><model>детские влажные салфетки ALTYN BALA 8шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="6"/></availabilities><price>150</price></offer>
+<offer sku="04037"><model>детские влажные салфетки ALTYN BALA 8шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="4"/></availabilities><price>150</price></offer>
 <offer sku="04086"><model>Shower Towel Мочалка для душа средней жесткости, цветы, в ассортименте, 1 шт.</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>1270</price></offer>
 <offer sku="04290"><model>SHARMEL Скульптор Estrade компактный №201 7 гр</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>13930</price></offer>
 <offer sku="04314"><model>Aura Ватные диски Classic 120шт</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="2"/></availabilities><price>1300</price></offer>
