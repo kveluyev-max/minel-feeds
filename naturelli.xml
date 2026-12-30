@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="29.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="30.12.2026 06:30" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
 <company>Naturelle</company>
 <merchantid>30259283</merchantid>
 <offers>
 <offer sku="00016"><model>Тени для глаз Soffio Masters 04 Королевский Бархат · Royal Velvet</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
 <offer sku="00017"><model>ART SOFFIO Masters карандаш №0129 Натуральный розовый</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="13"/></availabilities><price>710</price></offer>
-<offer sku="00023"><model>ART SOFFIO Matte Lips карандаш 820L - 332 Шоколадная Мокка</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="3"/></availabilities><price>790</price></offer>
+<offer sku="00023"><model>ART SOFFIO Matte Lips карандаш 820L - 332 Шоколадная Мокка</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>790</price></offer>
 <offer sku="00025"><model>Тени для глаз Soffio Masters 06 Лиловая Мечта · Purple Dream</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="1"/></availabilities><price>2690</price></offer>
 <offer sku="00050"><model>Карандаш для губ ART SOFFIO Matte Lips тон 0323 Идеально розовый</model><brand>Naturelle</brand><availabilities><availability available="yes" storeId="PP1" preOrder="0" stockCount="23"/></availabilities><price>710</price></offer>
 <offer sku="00063"><model>ART SOFFIO Подводка для глаз SF-22 с зеркальцем SOFFIO MASTERS Expressive View черный</model><brand>Naturelle</brand><availabilities><availability available="no" storeId="PP1"/></availabilities><price>2900</price></offer>
